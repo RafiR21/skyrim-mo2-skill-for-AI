@@ -1,0 +1,11 @@
+# File sistem dan editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# File sementara dan lokal
+*.tmp
+*.log
+.env
